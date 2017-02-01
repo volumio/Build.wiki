@@ -11,7 +11,7 @@ It will work in a similar way on Linux as well.
 - Complete the virtual machine settings with adding the preferred memory size, number of CPU’s, “bridged” as network Adapter (works best for a volumo environment in your own network). Default is legacy boot (via Syslinux), in case you wish to emulate UEFI, you need to tick the corresponding box in "System"
 
 ## Start building
-- Start the virtual machine and install the rpe-requisite packages:
+- Start the virtual machine and install the pre-requisite packages:
 
 git squashfs-tools kpartx multistrap qemu-user-static samba debootstrap parted dosfstools qemu binfmt-support and qemu-utils
 
